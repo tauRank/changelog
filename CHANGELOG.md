@@ -4,6 +4,13 @@ Product updates for [tauRank](https://taurank.com), the Airbnb and Booking rank 
 the countries your guests come from. Newest first; each entry is also a release in this repo's
 [Releases](https://github.com/tauRank/changelog/releases). The canonical copy is [taurank.com/changelog](https://taurank.com/changelog).
 
+## 2026-12-14 · Log your own changes
+
+- **Log a change** on the position chart records something you changed on your listing, such as new photos or a new title. It shows as a flag on the chart from the next day, so you can see how your position moved after it.
+- Hover the flag to read what you wrote. Remove a change from the same button.
+
+[Read on taurank.com](https://taurank.com/changelog#2026-12-14)
+
 ## 2026-12-08 · Ninety days of open dates
 
 - **Where you rank for your dates** shows the next 90 days. Scroll sideways to see them. It stopped where your listing's calendar ended, which for some listings was six weeks out.
