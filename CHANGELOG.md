@@ -4,6 +4,19 @@ Product updates for [tauRank](https://taurank.com), the Airbnb and Booking rank 
 the countries your guests come from. Newest first; each entry is also a release in this repo's
 [Releases](https://github.com/tauRank/changelog/releases). The canonical copy is [taurank.com/changelog](https://taurank.com/changelog).
 
+## 2026-12-19 · Notifications, and suggestions you can tick off
+
+- **Notifications**, in your account menu under Listings, lists what we noticed about your listings: new suggestions and a new listing's first rankings. A red dot on the menu stays while any suggestion is still open.
+- Suggestions are worked out every morning, and a listing's new ones from the same day arrive as one notification.
+- **Done** marks a suggestion you have acted on. It stays in the list, struck through, and no longer counts. **Snooze** still hides one for 30 days.
+- Suggestions are a table with their date, and sit right under your listing's summary.
+- Your price and rating are compared with similar listings from your newest search, and the suggestion says which country, party size and dates it used.
+- The listings table shows each listing's number of suggestions beside its title.
+- **Log a change** moved from the chart to **Changes**, which now sits right under the chart. Your calendar is at the bottom of the page.
+- Esc closes menus and confirmations, and Tab reaches a listing's title before its Edit and Delete buttons.
+
+[Read on taurank.com](https://taurank.com/changelog#2026-12-19)
+
 ## 2026-12-18 · What changed, and what to try next
 
 - **Changes**, above Suggestions, lists what changed on your listing in the last 7 or 30 days: new reviews, its rating, title, cancellation policy, guests and beds, and the changes you logged yourself. Each row shows your average position in the week before and since.
