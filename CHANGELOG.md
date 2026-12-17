@@ -4,6 +4,16 @@ Product updates for [tauRank](https://taurank.com), the Airbnb and Booking rank 
 the countries your guests come from. Newest first; each entry is also a release in this repo's
 [Releases](https://github.com/tauRank/changelog/releases). The canonical copy is [taurank.com/changelog](https://taurank.com/changelog).
 
+## 2026-12-18 · What changed, and what to try next
+
+- **Changes**, above Suggestions, lists what changed on your listing in the last 7 or 30 days: new reviews, its rating, title, cancellation policy, guests and beds, and the changes you logged yourself. Each row shows your average position in the week before and since.
+- **Suggestions** cover your reviews, a price that stays the same for every party size, and, when your listing ranks low, a more flexible cancellation policy. A price is flagged from 15% above or below comparable listings, down from 20%.
+- **Snooze** hides a suggestion for 30 days.
+- The number beside your listing's title shows how many suggestions it has. Click it to see them.
+- A scan that runs just after midnight counts for the day it was due, so a busy evening no longer leaves a gap in your chart. Readings from 16 December that were recorded on the 17th are back on the 16th.
+
+[Read on taurank.com](https://taurank.com/changelog#2026-12-18)
+
 ## 2026-12-17 · Your calendar, three months ahead
 
 - Your listing's calendar is read three months ahead, up from two. Weekend, week and month searches pick stays from the next three months, so nights you have free in the third month now count as free.
