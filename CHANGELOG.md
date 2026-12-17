@@ -4,6 +4,14 @@ Product updates for [tauRank](https://taurank.com), the Airbnb and Booking rank 
 the countries your guests come from. Newest first; each entry is also a release in this repo's
 [Releases](https://github.com/tauRank/changelog/releases). The canonical copy is [taurank.com/changelog](https://taurank.com/changelog).
 
+## 2026-12-17 · Your calendar, three months ahead
+
+- Your listing's calendar is read three months ahead, up from two. Weekend, week and month searches pick stays from the next three months, so nights you have free in the third month now count as free.
+- The stay price of a Booking.com listing is right when a night costs over 1,000. It was read far too low.
+- Fixed Airbnb listings that could not be read from the UK and Australia, and Booking.com searches from Australia that failed now and then.
+
+[Read on taurank.com](https://taurank.com/changelog#2026-12-17)
+
 ## 2026-12-14 · Log your own changes
 
 - **Log a change** on the position chart records something you changed on your listing, such as new photos or a new title. It shows as a flag on the chart from the next day, so you can see how your position moved after it.
